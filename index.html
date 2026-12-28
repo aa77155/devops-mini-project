@@ -1,10 +1,102 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>My Devops Project</title>
+  <meta charset="UTF-8">
+  <title>Colorful Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background: linear-gradient(135deg, #ff6b6b, #feca57, #48dbfb, #5f27cd);
+      min-height: 100vh;
+      color: #ffffff;
+    }
+    header {
+      background: rgba(0, 0, 0, 0.25);
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav a {
+      color: #ffeaa7;
+      text-decoration: none;
+      margin-left: 15px;
+      font-weight: bold;
+    }
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .cards {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      padding: 20px;
+      flex-wrap: wrap;
+    }
+    .card {
+      padding: 25px;
+      border-radius: 12px;
+      width: 240px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    }
+    .coral { background: #ff5e57; }
+    .teal  { background: #00d8d6; color: #1e272e; }
+    .gold  { background: #ffd32a; color: #1e272e; }
+    button {
+      background: #1e272e;
+      color: #ffffff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.25);
+      margin-top: 40px;
+    }
+  </style>
 </head>
 <body>
-<h1>Hello DeVps!</h1>
-<h2>My First CI/CD Project</h2>
-<p>Website deployed using Jenkins and Docker</p>
+
+  <header>
+    <h2>My Colorful Site</h2>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to a Vibrant Web Page</h1>
+    <p>Clean, responsive, and packed with color in under 75 lines.</p>
+    <button>Get Started</button>
+  </section>
+
+  <section class="cards">
+    <div class="card coral">
+      <h3>Card One</h3>
+      <p>Bright coral background with crisp white text.</p>
+    </div>
+    <div class="card teal">
+      <h3>Card Two</h3>
+      <p>Electric teal paired with dark charcoal text for contrast.</p>
+    </div>
+    <div class="card gold">
+      <h3>Card Three</h3>
+      <p>Warm sunflower gold to make key highlights pop.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 My Colorful Site</p>
+  </footer>
+
 </body>
 </html>
+
